@@ -1,0 +1,54 @@
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #fff;
+}
+
+.form-table {
+  border: 2px solid #666;
+  background-color: #ffffcc;
+  width: 600px;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+.form-table td {
+  padding: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-title {
+  text-align: center;
+  font-size: 24px;
+  color: #003366;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.label {
+  color: rgb(48, 144, 150);
+  font-weight: bold;
+}
+
+.highlight {
+  color: red;
+  text-align: center;
+  font-weight: bold;
+}
+
+.inline-input input {
+  width: 50px;
+  margin: 0 5px;
+}
+
+.note {
+  font-style: italic;
+  color: brown;
+  text-align: center;
+  border: 1px solid brown;
+}
+
+.btn {
+  display: block;
+  margin: 10px auto;
+  padding: 6px 20px;
+}

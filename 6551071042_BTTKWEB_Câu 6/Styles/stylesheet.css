@@ -1,0 +1,57 @@
+body {
+  font-family: "Times New Roman", serif;
+  background-color: #fff;
+  margin: 20px;
+}
+
+.main-table {
+  width: 100%;
+  border: 2px solid red;
+  border-collapse: collapse;
+}
+
+.banner {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+}
+
+.banner td {
+  font-size: 18px;
+  padding: 8px;
+}
+
+.logo-cell {
+  text-align: center;
+  vertical-align: middle;
+  background-color: white;
+}
+
+.logo-cell img {
+  height: 100px;
+}
+
+.title {
+  text-align: center;
+  background-color: #f8d7da;
+  color: darkred;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.left, .right {
+  vertical-align: top;
+  padding: 10px;
+}
+
+h2 {
+  color: red;
+  font-size: 18px;
+  margin-top: 10px;
+  margin-bottom: 5px;
+}
+
+ul, ol {
+  margin-top: 0;
+  margin-left: 20px;
+}

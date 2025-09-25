@@ -1,0 +1,35 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 20px;
+}
+
+h2, h3 {
+    text-align: center;   /* căn giữa */
+    color: red;
+    margin: 0;
+}
+
+ol {
+    margin-left: 50px;
+    color: blue;
+}
+
+ul {
+    margin-left: 50px;
+    color: blue;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.lienhe {
+    text-align: center;
+    margin-top: 20px;
+    font-weight: bold;
+}

@@ -1,0 +1,65 @@
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #f2f2f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-form {
+    width: 500px;
+    background-color: #fff;
+    padding: 15px;
+    border: 2px solid #444;
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: darkblue;
+}
+
+.login-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(218, 244, 206);  /* nền bảng màu xanh nhạt */
+}
+
+.login-table td {
+    padding: 8px;
+    border: 1px solid #333;
+}
+
+/* ✅ cột đầu tiên (tiêu đề hàng) chữ màu xanh */
+.login-table td:first-child {
+    color: rgb(37, 172, 19);
+    font-weight: bold;
+}
+
+input, select {
+    width: 95%;
+    padding: 5px;
+}
+/* Radio Nam/Nữ trên cùng một hàng */
+.radio-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px; /* khoảng cách giữa Nam và Nữ */
+}
+.radio-inline label {
+    margin-left: 3px;
+    margin-right: 15px;
+}
+
+button {
+    padding: 6px 14px;
+    background-color: rgb(102, 102, 110);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Câu 8</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <form class="login-form">
+        <h2>Phiếu đăng kí tham gia chương trình khuyến mãi</h2>
+
+        <table border="1" class="login-table">
+            <tr>
+                <td><label for="username">Họ và tên</label></td>
+                <td><input type="text" id="username" name="username"></td>
+            </tr>
+            <tr>
+                <td><label for="diachi">Địa chỉ</label></td>
+                <td><input type="address" id="diachi" name="diachi"></td>
+            </tr>
+            <tr>
+    <td><label for="gioitinh">Phái</label></td>
+        <td>
+        <div class="radio-inline">
+            <input type="radio" id="nam" name="gioitinh" value="nam">
+            <label for="nam">Nam</label>
+            <input type="radio" id="nu" name="gioitinh" value="nu">
+            <label for="nu">Nữ</label>
+        </div>
+        </td>
+        </tr>  
+
+                <td><label for="career">Nghề nghiệp</label></td>
+                <td>
+                    <select id="career" name="career">
+                        <option value="sinhvien">Sinh viên</option>
+                        <option value="gv">Giáo viên</option>
+                        <option value="kysu">Kỹ sư</option>
+                        <option value="khac">Khác</option>
+                    </select>
+                </td> 
+            <tr>
+                <td>Chọn sản phẩm tham gia</td>
+                <td>
+                    <select id="sanpham" size="4">
+                      <option>Kem đánh răng</option>
+                      <option>Bột giặt</option>
+                      <option>Dầu gội đầu</option>
+                      <option>Sữa tắm</option>
+                    </select>
+                </td>
+            </tr>
+                    <td><label for="doan">Số người tham gia</label></td>
+                <td><input type="Num" id="doan" name="doan"></td>
+
+            <tr>
+                <td colspan="2" style="text-align: center;">
+                    <button type="submit">Đồng ý</button>
+                </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

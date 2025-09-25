@@ -1,0 +1,40 @@
+body {
+    font-family: "Times New Roman", serif;
+    margin: 0;
+    height: 100vh;              /* cao bằng cửa sổ */
+    display: flex;              /* dùng flexbox để căn giữa */
+    justify-content: center;    /* căn giữa ngang */
+    align-items: center;        /* căn giữa dọc */
+    background-color: #f9f9f9;  /* nền nhẹ để nổi khung */
+}
+
+.khung {
+    border: 1px solid black;
+    width: 600px;
+    padding: 15px;
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+    color: green;
+}
+
+.mon {
+    margin: 10px 0;
+}
+
+.mon b {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.do {
+    color: red;
+}
+
+.code {
+    margin-left: 50px;
+    font-family: "Courier New", monospace;
+}
